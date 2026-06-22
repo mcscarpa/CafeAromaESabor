@@ -4,7 +4,7 @@
 
 O **Café Aroma & Sabor** é uma aplicação web desenvolvida para auxiliar na gestão de uma cafeteria, permitindo o controle de produtos, estoque e usuários.
 
-Este projeto foi desenvolvido como parte do curso técnico de **Desenvolvimento de Software do SENAI "Antonio Ermírio de Moraes" (Alumínio-SP)**, com o objetivo de aplicar na prática todas as etapas do ciclo de desenvolvimento de software, desde o levantamento de requisitos até a entrega da aplicação funcional.
+Este projeto foi desenvolvido como parte do curso técnico de **Desenvolvimento de Sistemas do SENAI**, com o objetivo de aplicar na prática todas as etapas do ciclo de desenvolvimento de software, desde o levantamento de requisitos até a entrega da aplicação funcional.
 
 A aplicação tem como foco oferecer uma solução simples e eficiente para gerenciamento interno de uma cafeteria.
 
